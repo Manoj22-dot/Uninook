@@ -125,7 +125,6 @@ function authShell() {
             <span>Alerts when a stall is approved</span>
           </div>
         </div>
-        <p>Student demo: aisha@student.edu / student123</p>
       </section>
       <section class="auth-box">
         <div class="panel">
@@ -135,7 +134,6 @@ function authShell() {
           </div>
           ${flashHtml()}
           ${authTab === "login" ? loginForm() : authTab === "forgot" ? forgotForm() : registerForm()}
-          <div class="hint">Admin: <b>admin@uninook.edu</b> / <b>admin123</b></div>
         </div>
       </section>
     </div>`;
